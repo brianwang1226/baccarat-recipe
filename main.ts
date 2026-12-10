@@ -13,6 +13,8 @@
 // /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt), no trailing
 // newline. Run-verified 2026-12-10: node main.ts writes exactly 648
 // bytes to entry.txt.
+// Revised 2026-12-10 21:05 CST (board-scan run): header note only — the
+// recipe text below is byte-identical to the gated 648-char entry.
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
